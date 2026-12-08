@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "ataylorme/eslint-annotate-action",
+    "synced_tag": "4.0.0",
+    "synced_commit": "5a8d8ab89a57679e90c32750e0f382e9d8570750",
+    "archived": false
+  },
+  "build": {
+    "package_manager": "npm@11.19.1",
+    "node_version": "24",
+    "script": "package"
+  }
+}
